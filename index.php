@@ -6,27 +6,16 @@
     <title>Document</title>
 </head>
 <body>
-    <h1>
-        <?php echo "Привет PHP" ?>
-    <h1>
-    <p>
-        <?php echo 2 * 2 + 2 - 5 ?>
-    </p>    
-    <p>
-        <?php
-            if (false) {
-            echo 'Hey';
-            echo 'PHP';
-            } else {
-                echo 'Bye';
-            }
+    <?php include 'header.php'?>
+    <!-- include_once 'header.php'
+         require 'header.php'
+         require_once 'header.php' -->
 
-            $user = 'John';
-            echo $user;
-
-
-            
-        ?>
-    </p>
+    <form action="calc.php" method="GET"> 
+        <input type="number" name="a">
+        <input type="number" name="b">
+        <input type="text">
+        <button type="submit">Отправить</button>
+    </form>
 </body>
 </html>
